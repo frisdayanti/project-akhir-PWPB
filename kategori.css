@@ -1,0 +1,110 @@
+/* --------------------------
+   KATEGORI — BANNER PANJANG
+---------------------------*/
+
+body {
+    background: #F7F9F8;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Hero kategori */
+.hero-kategori {
+    background: linear-gradient(120deg, #7FC7A2, #2B8A59);
+    padding: 70px 65px;
+    color: white;
+    border-radius: 0 0 22px 22px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.hero-kategori h1 {
+    font-size: 2.7rem;
+    font-weight: 700;
+}
+
+.hero-kategori p {
+    font-size: 1.15rem;
+    opacity: .92;
+    margin-top: 5px;
+}
+
+/* Wrapper */
+.kategori-section {
+    padding: 60px 70px;
+}
+
+/* Banner item */
+.banner-kategori {
+    width: 100%;
+    background: #ffffff;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    padding: 22px;
+    margin-bottom: 28px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+    transition: .3s ease;
+}
+
+.banner-kategori:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+/* Icon/gambar di sebelah kiri */
+.banner-kategori img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-right: 22px;
+}
+
+/* Konten text */
+.banner-info h3 {
+    font-size: 1.4rem;
+    color: #2B8A59;
+    margin-bottom: 6px;
+}
+
+.banner-info p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.45;
+}
+
+/* Button selengkapnya */
+.btn-banner {
+    margin-left: auto;
+    padding: 10px 20px;
+    background: #7FC7A2;
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn-banner:hover {
+    background: #2B8A59;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .kategori-section {
+        padding: 40px 25px;
+    }
+
+    .banner-kategori {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .banner-kategori img {
+        margin: 0 0 15px 0;
+    }
+
+    .btn-banner {
+        margin: 15px auto 0 auto;
+    }
+}
